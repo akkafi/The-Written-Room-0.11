@@ -1,0 +1,1130 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="The Written Room — A peaceful corner for thoughts, stories, poems and endless words.">
+
+    <meta name="theme-color" content="#f8f7f3">
+
+    <!-- favicons -->
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.png">
+
+    <title>The Written Room | Read • Feel • Reflect</title>
+
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="header" id="header">
+
+        <nav class="navbar container">
+
+            <!-- Logo -->
+
+            <a href="#home" class="brand">
+
+                <span class="brand-icon">
+                    <i class="fa-solid fa-feather-pointed"></i>
+                </span>
+
+                <span class="brand-content">
+
+                    <strong>The Written Room</strong>
+                    <small>Read · Feel · Reflect</small>
+
+                </span>
+
+            </a>
+
+
+            <!-- Navigation Links -->
+
+            <div class="nav-menu" id="navMenu">
+
+                <a href="#home" class="nav-link active">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <span>Home</span>
+
+                </a>
+
+                <a href="#posts" class="nav-link">
+
+                    Posts
+                </a>
+
+                <div class="nav-dropdown">
+
+                    <button
+                        class="nav-link dropdown-toggle"
+                        id="categoryDropdown"
+                        type="button"
+                    >
+
+                        Categories
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </button>
+
+                    <div class="dropdown-menu" id="categoryMenu">
+
+                        <button data-category="All">All Posts</button>
+
+                        <button data-category="Poetry">Poetry</button>
+
+                        <button data-category="Article">Articles</button>
+
+                        <button data-category="Islamic">Islamic</button>
+
+                        <button data-category="Life & Thoughts">Life & Thoughts</button>
+
+                        <button data-category="Technology">Technology</button>
+
+                        <button data-category="Others">Others</button>
+
+                    </div>
+
+                </div>
+
+                <a href="#about" class="nav-link">About</a>
+
+                <a href="#contact" class="nav-link">Contact</a>
+
+            </div>
+
+
+            <!-- Navbar Actions -->
+
+            <div class="nav-actions">
+
+                <button
+                    class="nav-icon-btn"
+                    id="searchToggle"
+                    type="button"
+                    aria-label="Search"
+                >
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+
+                <button
+                    class="theme-switch"
+                    id="themeToggle"
+                    type="button"
+                    aria-label="Toggle theme"
+                >
+
+                    <i class="fa-solid fa-sun"></i>
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+
+                <button
+                    class="write-button"
+                    id="writeButton"
+                    type="button"
+                >
+
+                    <i class="fa-solid fa-pen-to-square"></i>
+
+                    <span>Write a Post</span>
+
+                </button>
+
+
+                <button
+                    class="mobile-menu-btn"
+                    id="mobileMenuBtn"
+                    type="button"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                >
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+
+        <!-- Expandable Search -->
+
+        <div class="search-panel" id="searchPanel">
+
+            <div class="container search-inner">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search poems, articles, stories and more..."
+                    autocomplete="off"
+                >
+
+                <button id="clearSearch" type="button">
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <span class="hero-label">
+
+                        A PLACE FOR WORDS
+
+                    </span>
+
+                    <h1>The Written Room</h1>
+
+                    <h2>
+                        A peaceful corner for thoughts,
+                        stories and endless words.
+                    </h2>
+
+                    <span class="hero-divider"></span>
+
+                    <p>
+
+                        Here you'll find poems, thoughts,
+                        articles, and more — written with
+                        heart, for curious minds.
+
+                    </p>
+
+                    <a href="#posts" class="hero-button">
+
+                        Explore Posts
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-decoration">
+
+                <i class="fa-solid fa-feather-pointed"></i>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             POSTS SECTION
+        ========================== -->
+
+        <section class="posts-section container" id="posts">
+
+
+            <!-- Section Heading -->
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-eyebrow">
+
+                        WORDS THAT MATTER
+
+                    </span>
+
+                    <h2>Explore The Writings</h2>
+
+                    <p>
+                        A collection of thoughts, stories
+                        and meaningful words.
+                    </p>
+
+                </div>
+
+                <span class="total-posts" id="totalPosts">
+
+                    0 Posts
+
+                </span>
+
+            </div>
+
+
+            <!-- Filter + Search -->
+
+            <div class="filter-toolbar">
+
+                <div class="filter-list" id="filterList">
+
+                    <button
+                        class="filter-btn active"
+                        data-category="All"
+                        type="button"
+                    >
+
+                        <i class="fa-solid fa-border-all"></i>
+
+                        All Posts
+
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-category="Poetry"
+                        type="button"
+                    >
+
+                        <i class="fa-solid fa-feather"></i>
+
+                        Poetry
+
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-category="Article"
+                        type="button"
+                    >
+
+                        <i class="fa-solid fa-file-lines"></i>
+
+                        Articles
+
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-category="Life & Thoughts"
+                        type="button"
+                    >
+
+                        <i class="fa-solid fa-heart"></i>
+
+                        Life & Thoughts
+
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-category="Islamic"
+                        type="button"
+                    >
+
+                        <i class="fa-solid fa-mosque"></i>
+
+                        Islamic
+
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-category="Technology"
+                        type="button"
+                    >
+
+                        <i class="fa-solid fa-laptop"></i>
+
+                        Technology
+
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-category="Others"
+                        type="button"
+                    >
+
+                        <i class="fa-solid fa-ellipsis"></i>
+
+                        Others
+
+                    </button>
+
+                </div>
+
+                <div class="inline-search">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="search"
+                        id="inlineSearch"
+                        placeholder="Search posts..."
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- Content Layout -->
+
+            <div class="content-layout">
+
+
+                <!-- Posts -->
+
+                <div class="posts-main">
+
+                    <div class="result-info">
+
+                        <p id="resultText">
+
+                            Showing all posts
+
+                        </p>
+
+                        <button
+                            class="reset-filter"
+                            id="resetFilter"
+                            type="button"
+                        >
+
+                            Clear filters
+
+                            <i class="fa-solid fa-xmark"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- Dynamic Post Cards -->
+
+                    <div class="posts-grid" id="postsGrid">
+
+                    </div>
+
+
+                    <!-- Empty State -->
+
+                    <div class="empty-state" id="emptyState" hidden>
+
+                        <i class="fa-regular fa-folder-open"></i>
+
+                        <h3>No writings found</h3>
+
+                        <p>
+                            Try another search or category.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Pagination -->
+
+                    <nav
+                        class="pagination"
+                        id="pagination"
+                        aria-label="Post pages"
+                    >
+
+                        <button
+                            class="page-arrow"
+                            id="prevPage"
+                            type="button"
+                        >
+
+                            <i class="fa-solid fa-chevron-left"></i>
+
+                            Previous
+
+                        </button>
+
+                        <div class="page-numbers" id="pageNumbers"></div>
+
+                        <button
+                            class="page-arrow"
+                            id="nextPage"
+                            type="button"
+                        >
+
+                            Next
+
+                            <i class="fa-solid fa-chevron-right"></i>
+
+                        </button>
+
+                    </nav>
+
+                </div>
+
+
+                <!-- Right Sidebar -->
+
+                <aside class="right-sidebar">
+
+
+                    <!-- About Card -->
+
+                    <section class="about-card" id="about">
+
+                        <div class="about-heading">
+
+                            <i class="fa-solid fa-user-pen"></i>
+
+                            <h3>About Me</h3>
+
+                        </div>
+
+                        <p>
+
+                            A writer, a lifelong learner,
+                            and a lover of peaceful thoughts.
+                            I write to explore life, faith,
+                            and the beauty around us.
+
+                        </p>
+
+                        <a href="#contact" class="dark-button">
+
+                            Learn More
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                        <i class="fa-solid fa-leaf about-decoration"></i>
+
+                    </section>
+
+
+                    <!-- Popular Posts -->
+
+                    <section class="popular-card">
+
+                        <div class="popular-heading">
+
+                            <h3>
+
+                                <i class="fa-solid fa-fire"></i>
+
+                                Popular Posts
+
+                            </h3>
+
+                            <a href="#posts">
+
+                                View All
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </a>
+
+                        </div>
+
+                        <div
+                            class="popular-list"
+                            id="popularPosts"
+                        >
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- Category Summary -->
+
+                    <section class="category-card">
+
+                        <div class="popular-heading">
+
+                            <h3>
+
+                                <i class="fa-solid fa-layer-group"></i>
+
+                                Categories
+
+                            </h3>
+
+                        </div>
+
+                        <div
+                            class="category-summary"
+                            id="categorySummary"
+                        >
+
+                        </div>
+
+                    </section>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FEATURES
+        ========================== -->
+
+        <section class="features container">
+
+            <div class="feature-item">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                <div>
+
+                    <h3>Meaningful Words</h3>
+
+                    <p>Words with depth and feeling.</p>
+
+                </div>
+
+            </div>
+
+            <div class="feature-item">
+
+                <i class="fa-solid fa-pen-nib"></i>
+
+                <div>
+
+                    <h3>Original Writing</h3>
+
+                    <p>Personal thoughts and stories.</p>
+
+                </div>
+
+            </div>
+
+            <div class="feature-item">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <div>
+
+                    <h3>Written With Heart</h3>
+
+                    <p>Every word has a purpose.</p>
+
+                </div>
+
+            </div>
+
+            <div class="feature-item">
+
+                <i class="fa-solid fa-bookmark"></i>
+
+                <div>
+
+                    <h3>Always Discover</h3>
+
+                    <p>Explore something new every day.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             NEWSLETTER
+        ========================== -->
+
+        <section class="newsletter container" id="contact">
+
+            <div class="newsletter-content">
+
+                <div class="newsletter-icon">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </div>
+
+                <div>
+
+                    <h2>Stay Connected</h2>
+
+                    <p>
+                        Subscribe to receive the latest
+                        writings directly in your inbox.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <form class="newsletter-form" id="newsletterForm">
+
+                <input
+                    type="email"
+                    id="newsletterEmail"
+                    placeholder="Enter your email address"
+                    required
+                >
+
+                <button type="submit">
+
+                    Subscribe
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         PROFESSIONAL FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+
+        <!-- Footer Main -->
+
+        <div class="footer-main container">
+
+
+            <!-- Brand -->
+
+            <div class="footer-brand">
+
+                <a href="#home" class="footer-logo">
+
+                    <i class="fa-solid fa-feather-pointed"></i>
+
+                    <span>The Written Room</span>
+
+                </a>
+
+                <p class="footer-description">
+
+                    A peaceful corner where thoughts
+                    find words, stories find meaning,
+                    and every feeling finds a place.
+
+                </p>
+
+                <p class="footer-tagline">
+
+                    Read. Feel. Reflect.
+
+                </p>
+
+                <div class="footer-social">
+
+                    <a href="https://github.com/" aria-label="GitHub">
+
+                        <i class="fa-brands fa-github"></i>
+
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+
+                        <i class="fa-brands fa-youtube"></i>
+
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+                    <a href="#" aria-label="Email">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Quick Links -->
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="#home">Home</a>
+
+                <a href="#posts">All Posts</a>
+
+                <a href="#posts">Latest Writings</a>
+
+                <a href="#posts">Popular Posts</a>
+
+                <a href="#about">About Me</a>
+
+            </div>
+
+
+            <!-- Categories -->
+
+            <div class="footer-column">
+
+                <h3>Categories</h3>
+
+                <a href="#posts" data-footer-category="Poetry">Poetry</a>
+
+                <a href="#posts" data-footer-category="Article">Articles</a>
+
+                <a href="#posts" data-footer-category="Islamic">Islamic</a>
+
+                <a href="#posts" data-footer-category="Life & Thoughts">Life & Thoughts</a>
+
+                <a href="#posts" data-footer-category="Technology">Technology</a>
+
+            </div>
+
+
+            <!-- Contact -->
+
+            <div class="footer-column footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <p>
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <span>Contact through email</span>
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-pen-nib"></i>
+
+                    <span>Thoughts, ideas and collaboration</span>
+
+                </p>
+
+                <a href="mailto:your-email@example.com" class="footer-contact-link">
+
+                    Send a Message
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+
+        <div class="footer-bottom">
+
+            <div class="container footer-bottom-inner">
+
+                <p>
+
+                    &copy; <span id="currentYear"></span>
+
+                    The Written Room. All rights reserved.
+
+                </p>
+
+                <div class="footer-legal">
+
+                    <a href="#privacy">Privacy Policy</a>
+
+                    <span></span>
+
+                    <a href="#terms">Terms & Conditions</a>
+
+                </div>
+
+                <a href="#home" class="footer-top-link">
+
+                    Back to Top
+
+                    <i class="fa-solid fa-arrow-up"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         WRITE POST MODAL
+    ========================== -->
+
+    <div class="modal-overlay" id="postModal" hidden>
+
+        <div
+            class="post-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle"
+        >
+
+            <div class="modal-header">
+
+                <div>
+
+                    <span class="modal-eyebrow">
+                        YOUR WRITING SPACE
+                    </span>
+
+                    <h2 id="modalTitle">Create a New Post</h2>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="modal-close"
+                    id="closeModal"
+                    aria-label="Close"
+                >
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+
+            <form id="postForm">
+
+                <div class="form-group">
+
+                    <label for="postTitle">Post Title *</label>
+
+                    <input
+                        id="postTitle"
+                        name="title"
+                        type="text"
+                        placeholder="Give your writing a title"
+                        required
+                        maxlength="150"
+                    >
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="postCategory">Category *</label>
+
+                        <select
+                            id="postCategory"
+                            name="category"
+                            required
+                        >
+
+                            <option value="">Select Category</option>
+
+                            <option value="Poetry">Poetry</option>
+
+                            <option value="Article">Articles</option>
+
+                            <option value="Islamic">Islamic</option>
+
+                            <option value="Life & Thoughts">Life & Thoughts</option>
+
+                            <option value="Technology">Technology</option>
+
+                            <option value="Others">Others</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="postImage">Cover Image URL</label>
+
+                        <input
+                            id="postImage"
+                            name="image"
+                            type="url"
+                            placeholder="https://..."
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="postExcerpt">Short Description *</label>
+
+                    <textarea
+                        id="postExcerpt"
+                        name="excerpt"
+                        rows="2"
+                        maxlength="250"
+                        placeholder="Write a short introduction..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="postContent">Your Full Writing *</label>
+
+                    <textarea
+                        id="postContent"
+                        name="content"
+                        rows="12"
+                        placeholder="Start writing your thoughts, poem, story or documentation here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <div class="form-group checkbox-group">
+
+                    <label>
+
+                        <input
+                            type="checkbox"
+                            id="postFeatured"
+                        >
+
+                        Feature this post
+
+                    </label>
+
+                </div>
+
+
+                <div class="modal-actions">
+
+                    <button
+                        type="button"
+                        class="cancel-button"
+                        id="cancelPost"
+                    >
+
+                        Cancel
+
+                    </button>
+
+                    <button
+                        type="submit"
+                        class="publish-button"
+                        id="publishButton"
+                    >
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                        Publish Post
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         FULL POST MODAL
+    ========================== -->
+
+    <div class="modal-overlay" id="readModal" hidden>
+
+        <article
+            class="read-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="readTitle"
+        >
+
+            <button
+                class="modal-close read-close"
+                id="closeReadModal"
+                type="button"
+                aria-label="Close"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            <div id="fullPostContent"></div>
+
+        </article>
+
+    </div>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
